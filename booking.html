@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distination</title>
+    <!-- adding fonts to page -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <!-- adding icons to page -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- link css file -->
+    <link href="index.css" rel="stylesheet">
+</head>
+<body>
+    <!-- navbar -->
+        <header class="navbar">
+        <div class="logo">Travel Agency</div>
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">
+                    home
+                </a></li>
+                <li>
+                    <a href="destinations.html">
+                        Destinations
+                    </a>
+                </li>
+                <li>
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+                </li>
+                <li>
+                    <a href="booking.html">
+                        Booking
+                    </a>
+                </li>
+                <li>
+                    <a href="contact.html">
+                        Contact
+                    </a>
+                </li>
+            </ul>
+        </nav>
+            <button id="openAuthDesktop" class="sign1">Sign In / Sign Up</button>
+<div id="authModalDesktop" class="modal">
+  <div class="modal-content">
+    <span id="closeModalDesktop" class="close">&times;</span>
+    <h2 id="formTitleDesktop">Sign In</h2>
+    <form id="authFormDesktop">
+      <input type="text" placeholder="Username or Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Sign In</button>
+    </form>
+    <p>
+      <a href="#" id="toggleFormDesktop">Sign Up</a>
+    </p>
+  </div>
+</div>
+
+
+        <!-- mobile version -->
+            <div class="mobile">
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Booking Form -->
+        <section class="booking-form">
+    <form id="bookingForm">
+    <label for="name">Full Name</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+    <label for="country">Destination Country</label>
+        <select class="countryFilter" id="countryFilter">
+            <option value="">select country</option>
+            <option value="Egypt">Egypt</option>
+            <option value="Italy">Italy</option>
+            <option value="Greece">Greece</option>
+            <option value="France">France</option>
+            <option value="Maldives">Maldives</option>
+            <option value="Japan">Japan</option>
+            <option value="United Arab Emirates">United Arab Emirates</option>
+    </select>
+
+        <label for="date">Travel Date</label>
+        <input type="date" id="date" required>
+
+    <label for="duration">Duration (days)</label>
+    <input type="number" id="duration" min="1" max="30" required>
+
+        <label for="people">Number of People</label>
+        <input type="number" id="people" min="1" max="10" required>
+
+    <button type="submit">Confirm Booking</button>
+    </form>
+</section>
+        </section>
+            <footer>
+            <p>© 2025 TravelGo. All rights reserved.</p>
+        <div class="socials">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distination</title>
+    <!-- adding fonts to page -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <!-- adding icons to page -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- link css file -->
+    <link href="index.css" rel="stylesheet">
+</head>
+<body>
+    <!-- navbar -->
+        <header class="navbar">
+        <div class="logo">Travel Agency</div>
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">
+                    home
+                </a></li>
+                <li>
+                    <a href="destinations.html">
+                        Destinations
+                    </a>
+                </li>
+                <li>
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+                </li>
+                <li>
+                    <a href="booking.html">
+                        Booking
+                    </a>
+                </li>
+                <li>
+                    <a href="contact.html">
+                        Contact
+                    </a>
+                </li>
+            </ul>
+        </nav>
+            <button id="openAuthDesktop" class="sign1">Sign In / Sign Up</button>
+<div id="authModalDesktop" class="modal">
+  <div class="modal-content">
+    <span id="closeModalDesktop" class="close">&times;</span>
+    <h2 id="formTitleDesktop">Sign In</h2>
+    <form id="authFormDesktop">
+      <input type="text" placeholder="Username or Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Sign In</button>
+    </form>
+    <p>
+      <a href="#" id="toggleFormDesktop">Sign Up</a>
+    </p>
+  </div>
+</div>
+
+
+        <!-- mobile version -->
+            <div class="mobile">
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="booking.html">Booking</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+  <section class="page-title">
+    <h1>Travel Gallery</h1>
+    <p>Explore beautiful moments from around the world</p>
+  </section>
+
+  <!-- Filter -->
+  <div class="filter-bar">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="nature">Nature</button>
+    <button class="filter-btn" data-category="city">City</button>
+    <button class="filter-btn" data-category="beach">Beach</button>
+  </div>
+
+  <!-- Gallery Grid -->
+  <section class="gallery">
+    <div class="gallery-item" data-category="nature">
+        <img src="images/1-1.jpg" alt="Nature">
+    </div>
+    <div class="gallery-item" data-category="city">
+        <img src="images/tokyo.jpg" alt="City">
+    </div>
+    <div class="gallery-item" data-category="beach">
+        <img src="images/OIP (1).webp" alt="Beach">
+    </div>
+        <div class="gallery-item" data-category="beach">
+        <img src="images/OIP (2).webp" alt="Beach">
+    </div>
+    <div class="gallery-item" data-category="nature">
+        <img src="images/R (1).jpg" alt="Nature">
+    </div>
+        <div class="gallery-item" data-category="nature">
+        <img src="images/OIP (3).webp" alt="Nature">
+    </div>
+            <div class="gallery-item" data-category="nature">
+        <img src="images/OIP (4).webp" alt="Nature">
+    </div>
+    <div class="gallery-item" data-category="city">
+        <img src="images/roma1.webp" alt="City">
+    </div>
+        <div class="gallery-item" data-category="city">
+        <img src="images/cairo.webp" alt="City">
+    </div>
+        </div>
+        <div class="gallery-item" data-category="city">
+        <img src="images/paris.jpg" alt="City">
+    </div>
+        <div class="gallery-item" data-category="beach">
+        <img src="images/maldives.webp" alt="Beach">
+    </div>
+            <div class="gallery-item" data-category="beach">
+        <img src="images/edf28196b4872336dd28ecf549ff1ed8.webp" alt="Beach">
+    </div>
+</section>
+
+<!-- Lightbox -->
+    <div id="lightbox">
+    <span class="close">&times;</span>
+    <img id="lightbox-img" src="">
+    </div>
+    
+    <!-- footer -->
+    <footer>
+            <p>© 2025 TravelGo. All rights reserved.</p>
+        <div class="socials">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    </div>
+    </footer>
+        </section>
+        <script src="main.js"></script>
+</body>
+</html>

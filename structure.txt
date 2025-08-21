@@ -1,0 +1,144 @@
+travel-agency-website/
+│
+├── index.html              (Home Page)
+├── destinations.html       (Destinations Page)
+├── destination-details.html (Destination Details Page)
+├── gallery.html            (Gallery Page)
+├── booking.html            (Booking Page)
+├── contact.html            (Contact Page)
+│
+├── /css
+│   └── style.css           (Main Stylesheet)
+│
+├── /js
+│   └── main.js             (Scripts)
+│
+├── /images
+│   ├── logo.png
+│   ├── hero.jpg
+│   ├── paris.jpg
+│   ├── maldives.jpg
+│   └── other photos
+│
+└── /fonts 
+---------------------------------------
+home page:
+-------------------------------------------------
+| Navbar: Logo | Home | Destinations | Gallery  |
+|              | Booking | Contact              |
+-------------------------------------------------
+| Hero Section: صورة كبيرة + Search Box        |
+| "Find Your Dream Destination" + CTA Button    |
+-------------------------------------------------
+| Featured Destinations (3-6 كروت بالصور)      |
+-------------------------------------------------
+| Special Offers / Packages                     |
+-------------------------------------------------
+| Testimonials (Carousel أو Cards)              |
+-------------------------------------------------
+| Footer (Links + Social Media)                 |
+-------------------------------------------------
+-------------------------------------
+destination :
+-------------------------------------------------
+| Navbar                                        |
+-------------------------------------------------
+| Page Title: "Explore Destinations"            |
+-------------------------------------------------
+| Filter Bar: [Country] [Price] [Duration]      |
+-------------------------------------------------
+| Grid of Cards (صورة + اسم + سعر + زر Details)|
+-------------------------------------------------
+| Pagination / Load More                        |
+-------------------------------------------------
+| Footer                                        |
+-------------------------------------------------
+
+destination details :
+-------------------------------------------------
+| Navbar                                        |
+-------------------------------------------------
+| Banner: صورة كبيرة للمدينة                    |
+-------------------------------------------------
+| Title + Quick Info (Duration, Price, Rating)  |
+-------------------------------------------------
+| Itinerary / Trip Details                      |
+| - Day 1: ...                                  |
+| - Day 2: ...                                  |
+-------------------------------------------------
+| Photo Gallery (Mini Grid)                     |
+-------------------------------------------------
+| Book Now Button                               |
+-------------------------------------------------
+| Footer                                        |
+-------------------------------------------------
+
+
+gallery :
+-------------------------------------------------
+| Navbar                                        |
+-------------------------------------------------
+| Page Title: "Travel Moments"                  |
+-------------------------------------------------
+| Masonry / Grid Photos                         |
+| - Click = Lightbox                            |
+-------------------------------------------------
+| Footer                                        |
+-------------------------------------------------
+
+
+booking :
+-------------------------------------------------
+| Navbar                                        |
+-------------------------------------------------
+| Title: "Book Your Trip"                       |
+-------------------------------------------------
+| Booking Form:                                 |
+| [Name] [Email] [Phone]                        |
+| [Destination Dropdown] [Date Picker]          |
+| [Guests Number]                               |
+| Submit Button                                 |
+-------------------------------------------------
+| Confirmation Message بعد الـ Submit           |
+-------------------------------------------------
+| Footer                                        |
+-------------------------------------------------
+
+
+contact :
+-------------------------------------------------
+| Navbar                                        |
+-------------------------------------------------
+| Title: "Contact Us"                           |
+-------------------------------------------------
+| Contact Info (Address - Phone - Email)        |
+-------------------------------------------------
+| Contact Form (Name, Email, Message)           |
+-------------------------------------------------
+| Google Map Embed                              |
+-------------------------------------------------
+| Footer                                        |
+-------------------------------------------------
+
+
+🎨 Palette للـ Travel Agency Website
+
+Primary (أساسي – أزرق/فيروزي): #00B8D9
+
+Secondary (برتقالي – Accent): #FF9800
+
+Background Light (أبيض): #FFFFFF
+
+Background Gray (رمادي فاتح): #F7F9FC
+
+Background Dark (أزرق غامق للفوتر/الهيرو): #002B36
+
+Heading Text (أسود قوي): #222831
+
+Body Text (رمادي غامق): #4A4A4A
+
+Muted Text (رمادي فاتح): #7B8A8C
+
+
+
+
